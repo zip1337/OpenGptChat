@@ -19,7 +19,7 @@ jobs:
         run: dotnet publish -c Release -p:PublishProfile=win64 -p:PublishDir=..\Publish
 
       - name: Upload
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         with:
           name: Release
           path: Publish/OpenGptChat.exe
